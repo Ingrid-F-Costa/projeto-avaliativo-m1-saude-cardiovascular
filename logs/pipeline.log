@@ -1,0 +1,33 @@
+2026-12-09 12:30:33,039 | INFO | === INICIO DA PIPELINE ===
+2026-12-09 12:30:33,039 | INFO | Lendo arquivo: dados/brutos/dataset_indicadores_cardiovasculares.csv
+2026-12-09 12:30:33,127 | INFO | Leitura concluida: 254880 linhas e 23 colunas
+2026-12-09 12:30:33,703 | INFO | Inspecao | ausentes: {'BMI': 5025, 'MentHlth': 804, 'PhysHlth': 2209}
+2026-12-09 12:30:33,703 | INFO | Inspecao | id_repetido: 1200
+2026-12-09 12:30:33,703 | INFO | Inspecao | linhas_identicas: 1200
+2026-12-09 12:30:33,704 | INFO | Inspecao | iguais_sem_considerar_id: 24006
+2026-12-09 12:30:33,704 | INFO | Inspecao | fora_dominio: {'HighBP': 652, 'Age': 402}
+2026-12-09 12:30:33,704 | INFO | Inspecao | bmi_fora_da_faixa: 706
+2026-12-09 12:30:34,151 | INFO | Grafico salvo: grafico_alvo.png
+2026-12-09 12:30:34,375 | INFO | Grafico salvo: grafico_bmi.png
+2026-12-09 12:30:34,731 | INFO | Grafico salvo: grafico_idade.png
+2026-12-09 12:30:34,899 | INFO | Copias exatas removidas: 1200 (de 254880 para 253680)
+2026-12-09 12:30:34,924 | WARNING | Codigos invalidos em HighBP: 650 viraram NaN
+2026-12-09 12:30:34,993 | WARNING | Codigos invalidos em Age: 400 viraram NaN
+2026-12-09 12:30:35,015 | WARNING | BMI fora de [12, 98]: 700 viraram NaN
+2026-12-09 12:30:35,243 | INFO | Divisao: treino=202944 | teste=50736
+2026-12-09 12:30:35,244 | INFO | Proporcao do alvo no treino: 0.0942
+2026-12-09 12:30:35,244 | INFO | Proporcao do alvo no teste: 0.0942
+2026-12-09 12:30:35,276 | INFO | Regras aprendidas no treino: {'HighBP': 0.0, 'BMI': 27.0, 'MentHlth': 0.0, 'PhysHlth': 0.0, 'Age': 9.0}
+2026-12-09 12:30:35,290 | INFO | [treino] HighBP: 529 ausentes preenchidos com 0.0
+2026-12-09 12:30:35,294 | INFO | [treino] BMI: 4531 ausentes preenchidos com 27.0
+2026-12-09 12:30:35,296 | INFO | [treino] MentHlth: 638 ausentes preenchidos com 0.0
+2026-12-09 12:30:35,297 | INFO | [treino] PhysHlth: 1742 ausentes preenchidos com 0.0
+2026-12-09 12:30:35,299 | INFO | [treino] Age: 327 ausentes preenchidos com 9.0
+2026-12-09 12:30:35,305 | INFO | [teste] HighBP: 121 ausentes preenchidos com 0.0
+2026-12-09 12:30:35,307 | INFO | [teste] BMI: 1169 ausentes preenchidos com 27.0
+2026-12-09 12:30:35,308 | INFO | [teste] MentHlth: 162 ausentes preenchidos com 0.0
+2026-12-09 12:30:35,309 | INFO | [teste] PhysHlth: 458 ausentes preenchidos com 0.0
+2026-12-09 12:30:35,311 | INFO | [teste] Age: 73 ausentes preenchidos com 9.0
+2026-12-09 12:30:36,033 | INFO | Arquivos salvos em dados\processados
+2026-12-09 12:30:36,163 | INFO | Conferencia OK | treino=(202944, 24) | teste=(50736, 24)
+2026-12-09 12:30:36,168 | INFO | === FIM DA PIPELINE ===
